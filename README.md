@@ -59,6 +59,7 @@ You can choose to use the pretrained ViT-B/16 [weigthts](https://github.com/rwig
 ## Training & Evaluation
 
 Download trained weight from [gdrive](https://drive.google.com/file/d/1bqfJs4mvQd4jQELsj3utEEeS6SDzW30_/view?usp=sharing), then you can evaluate the model following:
+
 ```sh
 python test.py  --batch_size 64 \
                 --dataset ALFW2000 \
@@ -67,15 +68,8 @@ python test.py  --batch_size 64 \
                 --model_path ./weights/TokenHPEv1-ViTB-224_224-lyr3.tar \
                 --show_viz False 
 ```
-
-## Inference & Visualization
-You can get the visualizations following:
-```sh
-python inference.py  --model_path ./weights/TokenHPEv1-ViTB-224_224-lyr3.tar \
-                     --image_path img_path_here
-```
-
 You can train the model following:
+
 ```sh
 python train.py --batch_size 64 \
                 --num_epochs 60 \
@@ -85,6 +79,12 @@ python train.py --batch_size 64 \
                 --filename_list datasets/300W_LP/files.txt
 ```
 
+## Inference & Visualization
+You can get the visualizations following:
+```sh
+python inference.py  --model_path ./weights/TokenHPEv1-ViTB-224_224-lyr3.tar \
+                     --image_path img_path_here
+```
 ## Main results
 
 
